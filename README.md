@@ -1,4 +1,8 @@
-## Hi there 👋
+hv u got any plans 4 the new yr yet? cuz i def don't T^T, drop sum ideas 4 me pls!!
+
+<p align="center">
+  <img src="./anime.gif" alt="anime gif" width="200" />
+</p>
 
 <!--
 **p3arl-moeqt/p3arl-moeqt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
